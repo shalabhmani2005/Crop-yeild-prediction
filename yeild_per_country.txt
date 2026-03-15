@@ -1,0 +1,102 @@
+Area,yeild
+Albania,5711536
+Algeria,6711464
+Angola,5722563
+Argentina,32864032
+Armenia,4524100
+Australia,109111062
+Austria,10852258
+Azerbaijan,4608380
+Bahamas,4384717
+Bahrain,4443889
+Bangladesh,15440318
+Belarus,4704812
+Belgium,8442270
+Botswana,470651
+Brazil,167550306
+Bulgaria,6263075
+Burkina Faso,6083337
+Burundi,7031146
+Cameroon,10717883
+Canada,34706922
+Central African Republic,4255627
+Chile,20561214
+Colombia,26927138
+Croatia,6083167
+Denmark,10701651
+Dominican Republic,25312166
+Ecuador,21315591
+Egypt,36828848
+El Salvador,16855944
+Eritrea,1452416
+Estonia,3595638
+Finland,6210668
+France,15790618
+Germany,38780463
+Ghana,9260371
+Greece,14571925
+Guatemala,16508723
+Guinea,7975743
+Guyana,8361103
+Haiti,8619194
+Honduras,10920131
+Hungary,8824110
+India,327420324
+Indonesia,69193506
+Iraq,10984722
+Ireland,9104030
+Italy,32280700
+Jamaica,19698007
+Japan,124470912
+Kazakhstan,9965212
+Kenya,14391737
+Latvia,3698588
+Lebanon,6956804
+Lesotho,4258932
+Libya,9016288
+Lithuania,4174348
+Madagascar,6103523
+Malawi,8346715
+Malaysia,7934982
+Mali,15106720
+Mauritania,4465841
+Mauritius,12684212
+Mexico,130788528
+Montenegro,1645100
+Morocco,22173010
+Mozambique,6964027
+Namibia,3165475
+Nepal,4113713
+Netherlands,14086433
+New Zealand,17657728
+Nicaragua,12819227
+Niger,12316327
+Norway,6721305
+Pakistan,73897434
+Papua New Guinea,10729929
+Peru,15201910
+Poland,6564711
+Portugal,12154347
+Qatar,5995626
+Romania,6006156
+Rwanda,7741053
+Saudi Arabia,15171886
+Senegal,10342677
+Slovenia,7197013
+South Africa,41333132
+Spain,46773540
+Sri Lanka,11217741
+Sudan,1896346
+Suriname,14786468
+Sweden,8620653
+Switzerland,13336346
+Tajikistan,6295210
+Thailand,9511720
+Tunisia,3724246
+Turkey,52263950
+Uganda,7494314
+Ukraine,5496901
+United Kingdom,55419990
+Uruguay,9539820
+Zambia,7254311
+Zimbabwe,7408629
